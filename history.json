@@ -1244,5 +1244,94 @@
         "sample": 1
       }
     ]
+  },
+  {
+    "id": "46527634667:1",
+    "date": "2026-11-30T22:34:15.032Z",
+    "commit": "efa0868caf2a71c9793e5ccc851b4eef3c0edecc",
+    "url": "https://github.com/filipmares/agent-plugins/actions/runs/46527634667",
+    "runnerImage": "win22 20261123.376.1",
+    "benchmarkVersion": "3c981a620d07e0efefe30cc197f14e51084eebaa",
+    "results": [
+      {
+        "notes": 1000,
+        "status": "complete",
+        "exit": 0,
+        "metrics": {
+          "restored-note": {
+            "application-to-usable": {
+              "median": 6079.1927,
+              "p90": 7947.164000000004
+            },
+            "initial-scan": {
+              "median": 1470.1653000000006,
+              "p90": 2225.409200000009
+            },
+            "open-note": {
+              "median": 1372.5999999999767,
+              "p90": 2015.5
+            },
+            "search": {
+              "median": 1398.899999999965,
+              "p90": 2054.7000000000116
+            },
+            "warm-folder": {
+              "median": 1972.899999999965,
+              "p90": 2058.7000000000116
+            },
+            "warm-all": {
+              "median": 730.2999999999884,
+              "p90": 755.8999999999651
+            }
+          },
+          "list-only": {
+            "application-to-usable": {
+              "median": 3244.2228999999934,
+              "p90": 6202.268099999987
+            },
+            "initial-scan": {
+              "median": 1459.076000000001,
+              "p90": 1727.7416000000085
+            },
+            "open-note": {
+              "median": 2031,
+              "p90": 2099.7000000000116
+            },
+            "search": {
+              "median": 936.4000000000233,
+              "p90": 2037.5
+            },
+            "warm-folder": {
+              "median": 729.1000000000349,
+              "p90": 1991.5
+            },
+            "warm-all": {
+              "median": 755.2999999999884,
+              "p90": 756.6000000000349
+            }
+          }
+        },
+        "samples": 7,
+        "browserVersion": "Edg/158.0.4370.33",
+        "runtime": "Bun 1.4.4",
+        "os": "win32 10.0.20348 x64",
+        "cpu": "AMD EPYC 9V74 80-Core Processor                ",
+        "cpuThrottle": 1
+      },
+      {
+        "notes": 10000,
+        "status": "failed",
+        "exit": 1,
+        "metrics": {},
+        "samples": 7,
+        "browserVersion": "",
+        "runtime": "Bun 1.4.4",
+        "os": "win32 10.0.20348 x64",
+        "cpu": "AMD EPYC 9V74 80-Core Processor                ",
+        "cpuThrottle": 1,
+        "scenario": "restored-note",
+        "sample": 1
+      }
+    ]
   }
 ]
