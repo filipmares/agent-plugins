@@ -1600,5 +1600,94 @@
         "sample": 1
       }
     ]
+  },
+  {
+    "id": "47550680917:1",
+    "date": "2026-12-05T18:00:46.615Z",
+    "commit": "efa0868caf2a71c9793e5ccc851b4eef3c0edecc",
+    "url": "https://github.com/filipmares/agent-plugins/actions/runs/47550680917",
+    "runnerImage": "win22 20261129.381.1",
+    "benchmarkVersion": "3c981a620d07e0efefe30cc197f14e51084eebaa",
+    "results": [
+      {
+        "notes": 1000,
+        "status": "complete",
+        "exit": 0,
+        "metrics": {
+          "restored-note": {
+            "application-to-usable": {
+              "median": 5864.534499999994,
+              "p90": 9651.771499999999
+            },
+            "initial-scan": {
+              "median": 2240.6478999999963,
+              "p90": 2359.2878999999994
+            },
+            "open-note": {
+              "median": 3044.3000000000175,
+              "p90": 3448.0999999999767
+            },
+            "search": {
+              "median": 2944.5,
+              "p90": 3124.600000000006
+            },
+            "warm-folder": {
+              "median": 1149.4000000000233,
+              "p90": 2972.1999999999825
+            },
+            "warm-all": {
+              "median": 1176.5,
+              "p90": 1179.5
+            }
+          },
+          "list-only": {
+            "application-to-usable": {
+              "median": 3575.3140999999887,
+              "p90": 5861.890100000004
+            },
+            "initial-scan": {
+              "median": 2200.2894999999844,
+              "p90": 2296.319300000003
+            },
+            "open-note": {
+              "median": 3000,
+              "p90": 3154.6999999999534
+            },
+            "search": {
+              "median": 2073.100000000035,
+              "p90": 2979.5
+            },
+            "warm-folder": {
+              "median": 1126.5999999999767,
+              "p90": 3045
+            },
+            "warm-all": {
+              "median": 1150.5999999999767,
+              "p90": 1184
+            }
+          }
+        },
+        "samples": 7,
+        "browserVersion": "Edg/158.0.4370.45",
+        "runtime": "Bun 1.4.4",
+        "os": "win32 10.0.20348 x64",
+        "cpu": "AMD EPYC 7763 64-Core Processor                ",
+        "cpuThrottle": 1
+      },
+      {
+        "notes": 10000,
+        "status": "failed",
+        "exit": 1,
+        "metrics": {},
+        "samples": 7,
+        "browserVersion": "",
+        "runtime": "Bun 1.4.4",
+        "os": "win32 10.0.20348 x64",
+        "cpu": "AMD EPYC 7763 64-Core Processor                ",
+        "cpuThrottle": 1,
+        "scenario": "restored-note",
+        "sample": 1
+      }
+    ]
   }
 ]
