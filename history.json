@@ -2134,5 +2134,94 @@
         "sample": 1
       }
     ]
+  },
+  {
+    "id": "48919154938:1",
+    "date": "2026-12-12T02:32:11.550Z",
+    "commit": "efa0868caf2a71c9793e5ccc851b4eef3c0edecc",
+    "url": "https://github.com/filipmares/agent-plugins/actions/runs/48919154938",
+    "runnerImage": "win22 20261207.389.1",
+    "benchmarkVersion": "3c981a620d07e0efefe30cc197f14e51084eebaa",
+    "results": [
+      {
+        "notes": 1000,
+        "status": "complete",
+        "exit": 0,
+        "metrics": {
+          "restored-note": {
+            "application-to-usable": {
+              "median": 4501.87969999999,
+              "p90": 6839.1151
+            },
+            "initial-scan": {
+              "median": 1703.1653999999999,
+              "p90": 1977.5619000000006
+            },
+            "open-note": {
+              "median": 1615.6000000000931,
+              "p90": 2361
+            },
+            "search": {
+              "median": 1695.3999999999069,
+              "p90": 2539.6999999999534
+            },
+            "warm-folder": {
+              "median": 2336.600000000093,
+              "p90": 2498.399999999907
+            },
+            "warm-all": {
+              "median": 903.5,
+              "p90": 986
+            }
+          },
+          "list-only": {
+            "application-to-usable": {
+              "median": 2664.2198999999964,
+              "p90": 4601.083500000008
+            },
+            "initial-scan": {
+              "median": 1722.2307999999903,
+              "p90": 1849.4390999999887
+            },
+            "open-note": {
+              "median": 2364.100000000093,
+              "p90": 2591.399999999907
+            },
+            "search": {
+              "median": 1112.8000000000466,
+              "p90": 2424.4000000001397
+            },
+            "warm-folder": {
+              "median": 956.6999999999534,
+              "p90": 2419.8000000000466
+            },
+            "warm-all": {
+              "median": 909.6999999999534,
+              "p90": 962.3000000000466
+            }
+          }
+        },
+        "samples": 7,
+        "browserVersion": "Edg/158.0.4370.61",
+        "runtime": "Bun 1.4.4",
+        "os": "win32 10.0.20348 x64",
+        "cpu": "Intel(R) Xeon(R) 6973P-C",
+        "cpuThrottle": 1
+      },
+      {
+        "notes": 10000,
+        "status": "failed",
+        "exit": 1,
+        "metrics": {},
+        "samples": 7,
+        "browserVersion": "",
+        "runtime": "Bun 1.4.4",
+        "os": "win32 10.0.20348 x64",
+        "cpu": "Intel(R) Xeon(R) 6973P-C",
+        "cpuThrottle": 1,
+        "scenario": "restored-note",
+        "sample": 1
+      }
+    ]
   }
 ]
