@@ -3990,5 +3990,94 @@
         "sample": 1
       }
     ]
+  },
+  {
+    "id": "53323065956:1",
+    "date": "2027-01-02T16:19:05.596Z",
+    "commit": "efa0868caf2a71c9793e5ccc851b4eef3c0edecc",
+    "url": "https://github.com/filipmares/agent-plugins/actions/runs/53323065956",
+    "runnerImage": "win22 20261213.394.1",
+    "benchmarkVersion": "3c981a620d07e0efefe30cc197f14e51084eebaa",
+    "results": [
+      {
+        "notes": 1000,
+        "status": "complete",
+        "exit": 0,
+        "metrics": {
+          "restored-note": {
+            "application-to-usable": {
+              "median": 5117.2726,
+              "p90": 8759.627700000001
+            },
+            "initial-scan": {
+              "median": 2042.7158999999992,
+              "p90": 2172.9592999999877
+            },
+            "open-note": {
+              "median": 2719.3000000000175,
+              "p90": 2881.7000000000116
+            },
+            "search": {
+              "median": 2733.7000000000116,
+              "p90": 2983.600000000006
+            },
+            "warm-folder": {
+              "median": 971.6000000000349,
+              "p90": 2841.399999999994
+            },
+            "warm-all": {
+              "median": 979.3999999999942,
+              "p90": 1097.6999999999825
+            }
+          },
+          "list-only": {
+            "application-to-usable": {
+              "median": 3249.608199999988,
+              "p90": 5679.313899999994
+            },
+            "initial-scan": {
+              "median": 2037.0542000000132,
+              "p90": 2158.988799999992
+            },
+            "open-note": {
+              "median": 2923.5,
+              "p90": 2964.4000000000233
+            },
+            "search": {
+              "median": 1244.2999999999884,
+              "p90": 3001.600000000035
+            },
+            "warm-folder": {
+              "median": 1016.5999999999767,
+              "p90": 2894.2000000000116
+            },
+            "warm-all": {
+              "median": 982.1999999999534,
+              "p90": 1019.8999999999651
+            }
+          }
+        },
+        "samples": 7,
+        "browserVersion": "Edg/159.0.4402.55",
+        "runtime": "Bun 1.4.4",
+        "os": "win32 10.0.20348 x64",
+        "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+        "cpuThrottle": 1
+      },
+      {
+        "notes": 10000,
+        "status": "failed",
+        "exit": 1,
+        "metrics": {},
+        "samples": 7,
+        "browserVersion": "",
+        "runtime": "Bun 1.4.4",
+        "os": "win32 10.0.20348 x64",
+        "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+        "cpuThrottle": 1,
+        "scenario": "restored-note",
+        "sample": 1
+      }
+    ]
   }
 ]
